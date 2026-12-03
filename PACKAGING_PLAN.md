@@ -24,7 +24,7 @@ Blockers that `R CMD check` or CRAN will flag, in order of effort:
 
 ## Implementation phases (after approval)
 
-### Phase 1: Package skeleton
+### Phase 1: Package skeleton — done
 - `DESCRIPTION`:
   - Package UnMetImp, Version 1.5.0.
   - `Authors@R` with the user as maintainer (cre).

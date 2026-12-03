@@ -1,0 +1,33 @@
+bibentry(
+  bibtype = "Article",
+  title = "A Workflow for Missing Values Imputation of Untargeted Metabolomics Data",
+  author = c(
+    person("Tariq", "Faquih"),
+    person("Maarten", "van Smeden"),
+    person("Jiao", "Luo"),
+    person("Saskia", "le Cessie"),
+    person("Gabi", "Kastenmüller"),
+    person("Jan", "Krumsiek"),
+    person("Raymond", "Noordam"),
+    person("Diana", "van Heemst"),
+    person("Frits R.", "Rosendaal"),
+    person("Astrid", "van Hylckama Vlieg"),
+    person("Ko", "Willems van Dijk"),
+    person("Dennis O.", "Mook-Kanamori")
+  ),
+  journal = "Metabolites",
+  year = "2020",
+  volume = "10",
+  number = "12",
+  pages = "486",
+  doi = "10.3390/metabo10120486"
+)
+
+bibentry(
+  bibtype = "Manual",
+  title = "tofaquih/imputation_of_untargeted_metabolites: Official Release v1.4",
+  author = person("Tariq", "Faquih"),
+  year = "2022",
+  publisher = "Zenodo",
+  doi = "10.5281/zenodo.6347808"
+)

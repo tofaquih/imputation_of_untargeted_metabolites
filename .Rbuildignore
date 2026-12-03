@@ -1,0 +1,15 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^\.github$
+^LICENSE\.md$
+^PACKAGING_PLAN\.md$
+^cran-comments\.md$
+^UnMetImp\.r$
+^Example\.ipynb$
+^SimulationExamples$
+^install\.R$
+^runtime\.txt$
+^Rrequirments\.txt$
+^ExampleNeoData\.rds$
+^MetaboliteGroups\.rds$
+^data-raw$
