@@ -70,7 +70,7 @@ useknn2 <- function(X , dataframe , data_cor, ccm , maxN_input ) {
     #' 
     
     require(VIM)
-    Preds = get_aux_mets(data_cor , X ,ccm , maxN , maxN_input )
+    Preds = get_aux_mets(data_cor , X ,ccm , maxN = maxN_input )
     mean_qual = mean(Preds , na.rm = T)
     QualSummary <<- rbind(QualSummary , data.frame('Metabolite' = X , 'Mean_Quality' = mean_qual))
     cluster = c(names(Preds) , X )
